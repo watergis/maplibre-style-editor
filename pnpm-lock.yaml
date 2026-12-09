@@ -216,8 +216,8 @@ importers:
         specifier: ^1.9.0
         version: 1.9.0(maplibre-gl@6.21.0)
       '@maplibre/maplibre-gl-style-spec':
-        specifier: ^26.9.0
-        version: 26.11.0
+        specifier: ^27.0.0
+        version: 27.1.0
       '@watergis/maplibre-gl-export':
         specifier: ^6.0.0
         version: 6.1.0(maplibre-gl@6.21.0)
@@ -921,10 +921,6 @@ packages:
     resolution: {integrity: sha512-gaLiP6QSdoX7jjdhPX4neSV1B0dLNc/p69RCdoLvz3SpnbOssxAD0MXd308Wu3WJuVvfkaYnNc4B/GQTAYrAdQ==}
     peerDependencies:
       maplibre-gl: '>=3.0.0 <7.0.0'
-
-  '@maplibre/maplibre-gl-style-spec@26.11.0':
-    resolution: {integrity: sha512-MQMBqOkmVm7fLLun2l/bwOv9bURkvyEVISo/OYleb9/nsnfjQ6gs29isysARt5FK/k9RFM4SmH4eMTUQGlv0Pw==}
-    hasBin: true
 
   '@maplibre/maplibre-gl-style-spec@27.1.0':
     resolution: {integrity: sha512-8EkIhwOdhjhX6HdugboL0JEGQejqln7Xuve7X2sFFU35IUaCgucHRuuO0+0yWSzYEmEa/z4knkpwOYZdrF/wFA==}
@@ -3120,15 +3116,6 @@ snapshots:
       lodash.isequal: 4.5.0
       maplibre-gl: 6.21.0
       randomcolor: 0.6.2
-
-  '@maplibre/maplibre-gl-style-spec@26.11.0':
-    dependencies:
-      '@mapbox/jsonlint-lines-primitives': 2.0.3
-      '@mapbox/unitbezier': 1.0.0
-      json-stringify-pretty-compact: 4.0.0
-      minimist: 1.2.8
-      quickselect: 3.0.0
-      tinyqueue: 3.0.0
 
   '@maplibre/maplibre-gl-style-spec@27.1.0':
     dependencies:
